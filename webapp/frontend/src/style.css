@@ -1,0 +1,183 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    background: #f2f2f2;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+#app {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.container {
+    background: white;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 2rem;
+}
+
+h2 {
+    margin-bottom: 10px;
+    font-size: 1.5rem;
+}
+
+.subtitle {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #555;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+label {
+    /* margin-bottom: 5px; */
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+input,
+select {
+    padding: 12px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+div.form-group input {
+    width: 100%;
+}
+
+input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}
+
+.v-select {
+    width: 100%;
+    min-height: 46px;
+}
+
+.v-select .vs__dropdown-toggle {
+    height: 46px;
+    display: flex;
+    padding: 0 8px;
+    flex-wrap: nowrap;
+    overflow: hidden;
+}
+
+.v-select .vs__selected-options {
+    padding: 3px;
+    display: flex;
+    align-items: center;
+    flex-grow: 1;
+}
+
+.v-select .vs__selected {
+    margin: 2px;
+    padding: 4px 8px;
+    background: #f0f0f0;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+.v-select .vs__actions {
+    display: flex;
+    align-items: center;
+    padding: 4px 8px;
+}
+
+.v-select .vs__dropdown-menu {
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+}
+
+.equipment-section {
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid #ddd;
+}
+
+.equipment-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 8px;
+}
+
+.submit-button {
+    background: steelblue;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+    width: 100%;
+    max-width: 300px;
+    margin: 20px auto;
+    display: block;
+}
+
+.submit-button:disabled {
+    background: #aaa;
+    cursor: not-allowed;
+}
+
+.result {
+    margin-top: 20px;
+    padding: 20px;
+    background: steelblue;
+    color: white;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.result div.price {
+    font-size: 2.5rem;
+}
+
+.error {
+    margin-top: 20px;
+    padding: 15px;
+    background: lightcoral;
+    color: white;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.loading {
+    text-align: center;
+    padding: 15px;
+    color: steelblue;
+
+}
+
+@media(max-width: 768px) {
+    .container {
+        padding: 15px;
+    }
+}

@@ -1,0 +1,8 @@
+data/*.csv
+data/*.zip
+
+# Ignore other unnecessary files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
